@@ -5,7 +5,7 @@
 ## 🗓️ 회차별 기록
 
 <details>
-<summary>📝 1회차 (YYYY-MM-DD)</summary>
+<summary>📝 1회차 </summary>
 
 - **날짜(Date)**: YYYY-MM-DD  
 - **참석자(Attendees)**: @참석자1, @참석자2, ...
@@ -37,13 +37,5 @@
 - **시간:** YYYY-MM-DD HH:MM
 
 </details>
-
----
-
-<details>
-<summary>📝 2회차 (YYYY-MM-DD)</summary>
-
-- **날짜(Date)**: YYYY-MM-DD  
-- **참석자(Attendees)**: @참석자1, @참석자2, ...
 
 ---
