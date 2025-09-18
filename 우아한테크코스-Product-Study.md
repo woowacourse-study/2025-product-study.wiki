@@ -5,10 +5,10 @@
 ## 🗓️ 회차별 기록
 
 <details>
-<summary>📝 1회차 </summary>
+<summary>📝 잠실 1회차 </summary>
 
-- **날짜(Date)**: YYYY-MM-DD  
-- **참석자(Attendees)**: @참석자1, @참석자2, ...
+- **날짜(Date)**: 2025-09-18  
+- **참석자(Attendees)**: 돔푸, 솔라, 클레어, 세라, 수이, 머핀, 모다, 카멜, 하루
 
 ---
 ## 솔라
